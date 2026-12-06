@@ -1,5 +1,5 @@
 const cells = document.querySelectorAll(".cell");
-const currentTurn = document.getElementById("current-turn");
+let currentTurn = document.getElementById("current-turn");
 const turnStatus = document.getElementById("turn-status");
 let board = Array(9).fill("");
 let currentPlayer = "X";
@@ -23,7 +23,9 @@ function cellClicked(event) {
     const result = checkWinner();
     if (result !== null) {
         isActive = false;
-        turnStatus.innerText = result === "TIE" ? "It's a tie" : `Player ${result} wins`;
+        document.getElementById("overlay-msg").innerText =
+            result === "TIE" ? "ITS A TIE.. BORING" : `Player ${result} WINS!`;
+        document.getElementById("overlay").classList.remove("hidden");
         return;
     }
 
@@ -38,4 +40,17 @@ function checkWinner() {
         }
     }
     return board.includes("") ? null : "TIE";
+}
+
+document.getElementById("restart-btn").addEventListener("click", restart);
+
+function restart() {
+    board = Array(9).fill("");
+    currentPlayer = "X";
+    isActive = true;
+    currentTurn.innerText = "X";
+    turnStatus.innerHTML = 'player <span id="current-turn">X</span>\'s turn';
+    currentTurn = document.getElementById("current-turn");
+    cells.forEach(cell => cell.innerText = "");
+    document.getElementById("overlay").classList.add("hidden");
 }
