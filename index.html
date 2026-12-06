@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Tic Tac HELL NO</title>
+
+    <link rel="icon" type="image/png" href="./img/fav.png">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://damakerdev.github.io/tictactoe/">
+    <meta property="og:title" content="TIC TAC HELL NO! — Beat the Unbeatable BOT">
+    <meta property="og:description" content="A Tic-Tac-Toe game powered by the Minimax algorithm. Can you beat the bot?">
+    <meta property="og:image" content="https://damakerdev.github.io/tictactoe/img/og.png">
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="game-container">
+
+        <div class="header">
+            <h1>TIC TAC HELL NO!</h1>
+            <p>beat the computer if u can</p>
+            <div id="turn-status">player <span id="current-turn">X</span>'s turn</div>
+        </div>
+
+        <div class="board">
+            <div class="cell" data-index="0"></div>
+            <div class="cell" data-index="1"></div>
+            <div class="cell" data-index="2"></div>
+            <div class="cell" data-index="3"></div>
+            <div class="cell" data-index="4"></div>
+            <div class="cell" data-index="5"></div>
+            <div class="cell" data-index="6"></div>
+            <div class="cell" data-index="7"></div>
+            <div class="cell" data-index="8"></div>
+        </div>
+    </div>
+
+    <div id="overlay" class="overlay hidden">
+        <div id="overlay-content">
+            <h2 id="overlay-msg">Player X Wins!</h2>
+            <button id="restart-btn">Play Again</button>
+        </div>
+    </div>
+    <script src="./app.js"></script>
+</body>
+</html>
