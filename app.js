@@ -22,6 +22,7 @@ cells.forEach(cell=>{
 function cellClicked(event){
     const clicked=event.target;
     const clickedId=parseInt(clicked.getAttribute('data-index'));
+    console.log(`${clickedId} clicked`);
 
     if(board[clickedId]!=="" || !isActive || currentPlayer !== "X") return;
 
@@ -39,8 +40,10 @@ function cellClicked(event){
         overlay.classList.remove('hidden');
         return;
     }
+    //currentPlayer=currentPlayer==="X"?"O":"X";
     currentPlayer="O";
     currTurn.innerText=currentPlayer;
+    console.log(`turn: ${currentPlayer} \ncurrent board state:`, board);
     setTimeout(compMove,400);
 }
 
@@ -106,7 +109,7 @@ function checkWinner(currBoard=board) {
     return null;
 }
 
-
+//main juiceeee
 function minimax(tBoard,depth,isMaxim){
 
     if(checkWinner(tBoard)!==null){
