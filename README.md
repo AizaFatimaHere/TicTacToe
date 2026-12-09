@@ -1,41 +1,21 @@
-# 🫵 TIC TAC HELL NO!
+# TIC TAC HELL NO!
 
-an unbeatable tic tac toe game powered by the minimax algorithm. 
+A Tic Tac Toe game where you play against a computer that refuses to lose.
 
----
-## 📝 TODO
+Think you can beat it? Good luck. Hahahahah!
 
-- [X] board UI
-- [X] show X or O when click on grid, based on turns
-- [X] winning logic
-- [X] tie game logic
-- [X] game over condition
-- [X] restart game
+## About
 
-### the fun partttt
+The computer uses the **Minimax algorithm** to evaluate possible moves and pick the best one. It tries to win when it can, blocks your moves when needed, and basically makes sure you don't get an easy victory.
 
-- [X] minimax function with scoring system
-- [X] make the computer and human play turn by turn
----
-## WIP 
+## The Tricky Part
 
-![progressss](/img/progress.png)
+Getting Minimax to work properly was the fun part. Understanding how it checks different board possibilities and scores each outcome took some experimenting. Getting the turns, winning conditions and draws to work correctly was also something I had to work through.
 
+## Progress
 
-## Local Development Setup 
-
-Follow these steps to set up this project locally on your machine.
-
-### Prerequisites
-
-* A modern web browser (Google Chrome, Firefox, Safari, Edge)
-* [Git](https://git-scm.com/) installed on your machine
-* *(Optional)* [VS Code](https://code.visualstudio.com/) with the [Live Server extension](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer)
-
-
- Since this is a plain HTML, CSS, and JavaScript project, no external dependencies or package managers (e.g., npm) are required.
-
-To run this project, locate index.html in your project folder and double-click it to open directly in your web browser or right-click index.html inside VS Code and select "Open with Live Server".
+![Game progress](./img/progress.png)
 
 ---
-*learning minimax.*
+
+*Made while learning Minimax. Now go on, try to win. Hahahahah!*
